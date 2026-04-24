@@ -77,7 +77,7 @@ function App() {
                 <a href="/resume.pdf" target="_blank" className="btn-primary" style={{ textDecoration: 'none' }}>
                   Download Resume <ArrowDownIcon />
                 </a>
-                <a href="https://linkedin.com" target="_blank" rel="noreferrer" className="btn-secondary" style={{ textDecoration: 'none' }}>
+                <a href="https://www.linkedin.com/in/kibre-moges" target="_blank" rel="noreferrer" className="btn-secondary" style={{ textDecoration: 'none' }}>
                   <CustomLinkedinIcon /> LinkedIn
                 </a>
               </div>
